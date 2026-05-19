@@ -1,0 +1,74 @@
+{
+  "identifier" : "A1B2C3D4-E5F6-7890-ABCD-EF1234567890",
+  "nonRenewingSubscriptions" : [],
+  "products" : [],
+  "settings" : {
+    "_applicationInternalID" : "0",
+    "_developerTeamID" : "7T2NP3ZD5C",
+    "_failTransactionsEnabled" : false,
+    "_locale" : "en_US",
+    "_storefront" : "USA",
+    "_storeKitErrors" : []
+  },
+  "subscriptionGroups" : [
+    {
+      "id" : "21345678",
+      "localizations" : [
+        {
+          "description" : "Unlock unlimited quests, AI judging, and the full Sidequester experience.",
+          "displayName" : "Sidequester Pro",
+          "locale" : "en_US"
+        }
+      ],
+      "name" : "Sidequester Pro",
+      "subscriptions" : [
+        {
+          "adHocOffers" : [],
+          "codeOffers" : [],
+          "displayPrice" : "29.99",
+          "familyShareable" : false,
+          "groupNumber" : 1,
+          "internalID" : "10000001",
+          "introductoryOffer" : null,
+          "localizations" : [
+            {
+              "description" : "Unlimited quests, AI judge, and lore log — billed yearly.",
+              "displayName" : "Sidequester Pro — Annual",
+              "locale" : "en_US"
+            }
+          ],
+          "productID" : "me.ethanjagoda.sidequester.pro.annual",
+          "recurringSubscriptionPeriod" : "P1Y",
+          "referenceName" : "Sidequester Pro Annual",
+          "subscriptionGroupID" : "21345678",
+          "type" : "RecurringSubscription"
+        },
+        {
+          "adHocOffers" : [],
+          "codeOffers" : [],
+          "displayPrice" : "4.99",
+          "familyShareable" : false,
+          "groupNumber" : 2,
+          "internalID" : "10000002",
+          "introductoryOffer" : null,
+          "localizations" : [
+            {
+              "description" : "Unlimited quests, AI judge, and lore log — billed weekly.",
+              "displayName" : "Sidequester Pro — Weekly",
+              "locale" : "en_US"
+            }
+          ],
+          "productID" : "me.ethanjagoda.sidequester.pro.weekly",
+          "recurringSubscriptionPeriod" : "P1W",
+          "referenceName" : "Sidequester Pro Weekly",
+          "subscriptionGroupID" : "21345678",
+          "type" : "RecurringSubscription"
+        }
+      ]
+    }
+  ],
+  "version" : {
+    "major" : 4,
+    "minor" : 0
+  }
+}

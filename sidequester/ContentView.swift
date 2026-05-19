@@ -1,24 +1,11 @@
-//
-//  ContentView.swift
-//  sidequester
-//
-//  Created by Ethan Jagoda on 5/17/26.
-//
-
 import SwiftUI
 
+// Legacy placeholder retained for Xcode preview; main entry is RootView.
 struct ContentView: View {
-    var body: some View {
-        VStack {
-            Image(systemName: "globe")
-                .imageScale(.large)
-                .foregroundStyle(.tint)
-            Text("Hello, world!")
-        }
-        .padding()
-    }
+    var body: some View { RootView() }
 }
 
 #Preview {
     ContentView()
+        .environment(AppState())
 }
